@@ -3,7 +3,7 @@
 ## [API Documentation](https://github.com/nachen98/Youtube-Clone/wiki/API-Documentation)
 API routes used to interact with the database.
 
-## [Database Schema]
+## [Database Schema](https://github.com/nachen98/Youtube-Clone/wiki/Database-Schema)
 Schema of the Flask-SQLAlchemy database.
 
 ## [Features List]
