@@ -1,6 +1,6 @@
 # Welcome to the Youtube-Clone wiki!
 
-## [API Documentation](https://github.com/nachen98/Discord-Clone/wiki/API-Documentation)
+## [API Documentation](https://github.com/nachen98/Youtube-Clone/wiki/API-Documentation)
 API routes used to interact with the database.
 
 ## [Database Schema](https://github.com/nachen98/Discord-Clone/wiki/Database-Schema)
