@@ -15,7 +15,7 @@
 * Authorized users can post, update and delete their comments on specific videos.
 
 
-## The rest of the features will be implemented after previous required features are finished.
+## The features below will be implemented after previous required features are finished.
 
 ## Subscriptions
 * Authorized users can subscribe to other users.
