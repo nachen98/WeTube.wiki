@@ -9,7 +9,7 @@ Schema of the Flask-SQLAlchemy database.
 ## [Features List](https://github.com/nachen98/Youtube-Clone/wiki/Features-List)
 Details on the app features.
 
-## [Redux Store Shape]
+## [Redux Store Shape](https://github.com/nachen98/Youtube-Clone/wiki/Redux-Store-Shape)
 Pseudo code for the Redux store state.
 
 ## [User Stories](https://github.com/nachen98/Youtube-Clone/wiki/User-Stories)
