@@ -12,7 +12,8 @@ Details on the app features.
 ## [Redux Store Shape]
 Pseudo code for the Redux store state.
 
-## [User Stories]
+## [User Stories](https://github.com/nachen98/Youtube-Clone/wiki/User-Stories)
 Description of what's being built.
 
-
+## [WireFrames]
+Display the components of this app.
