@@ -1,4 +1,5 @@
-store = {
+```
+store = 
   session: {},
   videos: {
     allVideos: {
@@ -7,7 +8,7 @@ store = {
       },
     },
     singleVideo: {
-      VideoData,
+      videoData,
       Owner: {
         ownerData,
       },
