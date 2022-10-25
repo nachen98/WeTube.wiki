@@ -6,7 +6,7 @@ API routes used to interact with the database.
 ## [Database Schema](https://github.com/nachen98/Youtube-Clone/wiki/Database-Schema)
 Schema of the Flask-SQLAlchemy database.
 
-## [Features List]
+## [Features List](https://github.com/nachen98/Youtube-Clone/wiki/Features-List)
 Details on the app features.
 
 ## [Redux Store Shape]
@@ -14,4 +14,5 @@ Pseudo code for the Redux store state.
 
 ## [User Stories]
 Description of what's being built.
+
 
