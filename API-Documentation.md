@@ -655,3 +655,208 @@ Delete an existing comment.
       "statusCode": 404
     }
     ```
+
+
+
+## VIDEOLIKES
+
+### Get all Likes by a video's id
+
+Returns all the likes that belong to a video specified by id.
+
+* Require Authentication: false
+* Request
+  * Method: GET
+  * URL: /api/videos/:videoId/likes
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "VideoLikes": [
+        {
+          "id": 1,
+          "is_like": True
+          "userId": 1,
+          "videoId": 1,
+  
+          "User": {
+            "id": 1,
+            "username": "JohnSmith",
+            "profile_pic": "image url"
+          },
+        }
+      ]
+    }
+    ```
+
+### Create a Like for a Video based on the Video's id
+
+Create and return a new comment for a video specified by id.
+
+* Require Authentication: true
+* Request
+  * Method: POST
+  * URL: /api/videos/:videoId/likes
+  * Headers:
+    * Content-Type: application/json
+ 
+    ```
+
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "id": 1,
+      "userId": 1,
+      "videoId": 1,
+    }
+    ```
+
+* Error response: Couldn't find a video with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Video couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
+### Remove a Like
+
+Remove an existing like.
+
+* Require Authentication: true
+* Require proper authorization: Like must belong to the current user
+* Request
+  * Method: DELETE
+  * URL: /api/videos/:videoId/likes/:likeId
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Successfully deleted",
+      "statusCode": 200
+    }
+    ```
+
+
+## COMMENTLIKES
+
+### Get all Likes by a Comment's id
+
+Returns all the likes that belong to a comment specified by id.
+
+* Require Authentication: false
+* Request
+  * Method: GET
+  * URL: /api/comments/:commentId/likes
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "CommentLikes": [
+        {
+          "id": 1,
+          "is_like": Boolean
+          "userId": 1,
+          "commentId": 1,
+  
+          "User": {
+            "id": 1,
+            "username": "JohnSmith",
+            "profile_pic": "image url"
+          },
+        }
+      ]
+    }
+    ```
+
+### Create a Like for a Comment based on the Comment's id
+
+Create and return a new like for a comment specified by id.
+
+* Require Authentication: true
+* Request
+  * Method: POST
+  * URL: /api/comments/:commentId/likes
+  * Headers:
+    * Content-Type: application/json
+ 
+    ```
+
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "id": 1,
+      "userId": 1,
+      "commentId": 1,
+    }
+    ```
+
+* Error response: Couldn't find a comment with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Comment couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
+### Remove a Like
+
+Remove an existing like.
+
+* Require Authentication: true
+* Require proper authorization: Like must belong to the current user
+* Request
+  * Method: DELETE
+  * URL: /api/comment/:commentId/likes/:likeId
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Successfully deleted",
+      "statusCode": 200
+    }
+    ```
